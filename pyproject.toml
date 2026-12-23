@@ -1,0 +1,38 @@
+[project]
+name = "credit-segmentation"
+version = "0.1.0"
+description = "Credit Card Customer Segmentation — Data Auditing, StandardScaler Preprocessing, K-Means & Hierarchical Clustering."
+readme = "README.md"
+authors = [
+    { name = "cmd-hmn", email = "hafizmuhammadnoor01@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.4.2",
+    "matplotlib>=3.10.0",
+    "numpy>=2.2.0",
+    "pandas>=2.2.3",
+    "rich>=14.0.0",
+    "scikit-learn>=1.6.1",
+    "scipy>=1.15.0",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+cc-segment = "credit_segmentation:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.5",
+    "jupyterlab>=4.3.5",
+    "nbclient>=0.10.2",
+    "nbformat>=5.10.4",
+    "pytest>=8.3.5",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
